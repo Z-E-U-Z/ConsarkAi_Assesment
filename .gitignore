@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Playwright generated artifacts
+test-results/
+playwright-report/
+downloads/
+screenshots/
+
+# TypeScript build output
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor configs
+.vscode/settings.json
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/

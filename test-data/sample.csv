@@ -1,0 +1,6 @@
+id,name,email,role
+1,Alice Johnson,alice@example.com,Admin
+2,Bob Smith,bob@example.com,Developer
+3,Carol White,carol@example.com,QA Engineer
+4,David Brown,david@example.com,Designer
+5,Eve Davis,eve@example.com,Product Manager

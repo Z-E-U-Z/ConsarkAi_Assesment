@@ -1,0 +1,24 @@
+{
+  "name": "fileio-playwright-automation",
+  "version": "1.0.0",
+  "description": "File.io upload/download testing",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "clean": "rimraf downloads/* screenshots/* playwright-report/* test-results/*"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5",
+    "rimraf": "^5.0.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Vamsi",
+  "license": "MIT"
+}
